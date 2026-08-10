@@ -1,0 +1,22 @@
+MAYOLUNGGAY SIMPLE PRODUCT WEBSITE
+
+This version includes:
+- About the Company / Agrisibol
+- Product introduction
+- Price placeholder
+- Product features
+- Order instructions
+- Contact/social media placeholders
+- Mobile-friendly design
+
+EDITING:
+Open index.html in a text editor and replace:
+₱___ / jar
+@YourMayolunggayPage
+@YourMayolunggay
+09XX XXX XXXX
+Your pickup/delivery location
+
+To change the logo, replace assets/mayolunggay-logo.jpg with your new image.
+
+To make the Order Now button go directly to Messenger/Instagram, replace the # links in index.html with your actual page URL.

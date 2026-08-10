@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mayolunggay — The Green Revolution in Every Spread</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#315b24;--green2:#567a43;--cream:#f8f3e7;--white:#fffdf8;--soft:#e9eedc;--text:#293324}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font-family:"DM Sans",sans-serif}
+nav{position:sticky;top:0;z-index:10;background:rgba(248,243,231,.94);backdrop-filter:blur(12px);border-bottom:1px solid #dfe4d2}
+.nav{max-width:1100px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:700;letter-spacing:.08em}
+.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.links{display:flex;gap:25px;font-size:14px;font-weight:600}
+.links a{text-decoration:none;color:inherit}.links a:hover{color:var(--green2)}
+.hero{max-width:1100px;margin:auto;min-height:82vh;padding:65px 22px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:700;color:var(--green2)}
+h1,h2{font-family:"Playfair Display",serif;color:var(--green)}
+h1{font-size:clamp(55px,8vw,88px);line-height:.92;margin:16px 0}
+.tagline{font:600 25px/1.35 "Playfair Display",serif;margin:0 0 18px}
+.hero p{line-height:1.7;color:#606a5a;max-width:500px}
+.logo{background:var(--white);padding:18px;border-radius:28px;box-shadow:0 20px 60px #315b2415;transform:rotate(1deg)}
+.logo img{width:100%;display:block;border-radius:18px}
+.btn{display:inline-block;padding:14px 23px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-weight:700;margin-top:18px}
+section{padding:80px 22px}.wrap{max-width:1000px;margin:auto}
+h2{font-size:clamp(38px,5vw,55px);margin:8px 0 15px}
+.sub{color:#65705f;line-height:1.7;max-width:650px}
+.about{background:var(--white)}.about h3{color:var(--green);margin-top:0}.about p{line-height:1.7;color:#65705f}.product{background:var(--green);color:white}.product h2{color:white}.product .sub{color:#e0ead8}
+.product-box{margin-top:35px;background:white;color:var(--text);border-radius:25px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.price{font-size:34px;font-weight:700;color:var(--green);margin:12px 0}
+.features{list-style:none;padding:0;line-height:2}.features li:before{content:"✓";color:var(--green2);font-weight:bold;margin-right:10px}
+.order{background:#edf1e1}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.step{background:var(--white);border:1px solid #dfe4d2;border-radius:20px;padding:25px}
+.num{font-size:13px;color:var(--green2);font-weight:700;letter-spacing:.15em}
+.step h3{color:var(--green);margin-bottom:8px}.step p{font-size:14px;line-height:1.6;color:#65705f}
+.contact{text-align:center}.contact .box{background:var(--white);border-radius:24px;padding:35px;margin-top:30px;border:1px solid #dfe4d2}
+.contact a{color:var(--green);font-weight:700;text-decoration:none}
+footer{background:#24351e;color:#dfe8d5;text-align:center;padding:35px 22px;font-size:13px}
+@media(max-width:750px){.links{display:none}.hero,.product-box{grid-template-columns:1fr}.hero{padding-top:40px}.logo{max-width:520px;margin:auto}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="nav">
+<a class="brand" href="#home"><img src="assets/mayolunggay-logo.jpg" alt="Mayolunggay"><span>MAYOLUNGGAY</span></a>
+<div class="links"><a href="#about">About Us</a><a href="#product">Product</a><a href="#order">How to Order</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<section id="home">
+<div class="hero">
+<div>
+<div class="eyebrow">A greener kind of spread</div>
+<h1>Mayolunggay</h1>
+<div class="tagline">The Green Revolution in Every Spread.</div>
+<p>A creamy mayonnaise infused with malunggay — bringing a fresh Filipino twist to an everyday favorite.</p>
+<a class="btn" href="#order">Order Now →</a>
+</div>
+<div class="logo"><img src="assets/mayolunggay-logo.jpg" alt="Mayolunggay logo"></div>
+</div>
+</section>
+
+
+<section class="about" id="about">
+<div class="wrap">
+<div class="eyebrow">About the Company</div>
+<h2>Growing Agriculture. Creating Possibilities.</h2>
+<p class="sub">Agrisibol is an agribusiness venture focused on transforming locally available agricultural products into innovative, value-added food products. We aim to help agriculture grow by turning local resources into products that are practical, appealing, and meaningful to consumers.</p>
+<p class="sub" style="margin-top:16px">Our first product, <strong>Mayolunggay</strong>, transforms malunggay into a unique mayonnaise-based spread, giving a familiar everyday condiment a distinctly Filipino and agricultural twist.</p>
+<div class="product-box" style="margin-top:30px">
+<div>
+<h3>Our Purpose</h3>
+<p>We believe that local agricultural products can become more than raw ingredients. Through creativity, processing, and entrepreneurship, we create products that add value while showcasing the potential of Filipino agriculture.</p>
+</div>
+<div>
+<h3>Our Vision</h3>
+<p>To create innovative and accessible agricultural products that connect local crops with modern consumers and open new opportunities for agribusiness.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="product" id="product">
+<div class="wrap">
+<div class="eyebrow">Our Product</div>
+<h2>Meet Mayolunggay.</h2>
+<p class="sub">Your familiar creamy mayo, made more exciting with malunggay. Perfect for sandwiches, fries, burgers, snacks, and anything that deserves a delicious spread.</p>
+<div class="product-box">
+<div>
+<h3>Mayolunggay Original</h3>
+<div class="price">₱___ / jar</div>
+<p>Freshly prepared • Creamy • Malunggay-infused</p>
+<a class="btn" href="#order">Get Yours</a>
+</div>
+<ul class="features">
+<li>Made with malunggay</li>
+<li>Distinctive Filipino-inspired flavor</li>
+<li>Easy everyday spread</li>
+<li>Great for snacks and meals</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="order" id="order">
+<div class="wrap">
+<div class="eyebrow">Ordering</div>
+<h2>How to order</h2>
+<p class="sub">Getting your Mayolunggay is easy. Choose your preferred way to place an order.</p>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>Message Us</h3><p>Send us a message through our Facebook or Instagram page.</p></div>
+<div class="step"><div class="num">02</div><h3>Place Your Order</h3><p>Tell us how many jars you want and confirm your pickup or delivery details.</p></div>
+<div class="step"><div class="num">03</div><h3>Enjoy Your Spread</h3><p>Wait for your order and enjoy the green revolution in every spread.</p></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">Get in touch</div>
+<h2>Ready to try Mayolunggay?</h2>
+<div class="box">
+<p><strong>Facebook:</strong> <a href="#">@YourMayolunggayPage</a></p>
+<p><strong>Instagram:</strong> <a href="#">@YourMayolunggay</a></p>
+<p><strong>Contact:</strong> <a href="tel:+639000000000">09XX XXX XXXX</a></p>
+<p><strong>Location:</strong> Your pickup/delivery location</p>
+</div>
+</div>
+</section>
+
+<footer><strong>MAYOLUNGGAY</strong><br>The Green Revolution in Every Spread.</footer>
+</body>
+</html>
